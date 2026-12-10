@@ -7,5 +7,5 @@ repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
 git clone https://github.com/moto-sm8550-Evo/.github -b cnb .repo/local_manifests
 repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
 
-. build/envsetup.sh; lunch lineage_rtwo-user; m evolution
+. build/envsetup.sh; lunch lineage_rtwo-cp2a-user; m evolution
 ```

@@ -1,18 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <!-- device trees -->
-    <project name="moto-sm8550-Evo/android_device_motorola_sm8550-common" path="device/motorola/sm8550-common" remote="github" revision="cnb"/>
-    <project name="moto-sm8550-Evo/android_device_motorola_rtwo" path="device/motorola/rtwo" remote="github" revision="cnb"/>
+  <remote name="motorola" fetch="https://github.com/Moto-SM8550-Evo/" revision="cnb" />
+  <remote name="evo" fetch="https://github.com/Evolution-X-Devices/" revision="cnb" />
 
-    <!-- kernel -->
-    <project name="LineageOS/android_kernel_motorola_sm8550" path="kernel/motorola/sm8550" remote="github" revision="lineage-24.0"/>
-    <project name="LineageOS/android_kernel_motorola_sm8550-devicetrees" path="kernel/motorola/sm8550-devicetrees" remote="github" revision="lineage-24.0"/>
-    <project name="LineageOS/android_kernel_motorola_sm8550-modules" path="kernel/motorola/sm8550-modules" remote="github" revision="lineage-24.0"/>
+  <!-- device trees -->
+  <project name="device_motorola_sm8550-common" path="device/motorola/sm8550-common" remote="motorola"/>
+  <project name="device_motorola_rtwo" path="device/motorola/rtwo" remote="motorola" />
 
-    <!-- vendor -->
-    <project name="moto-sm8550-Evo/proprietary_vendor_motorola_sm8550-common" path="vendor/motorola/sm8550-common" remote="github" revision="cnb"/>
-    <project name="moto-sm8550-Evo/proprietary_vendor_motorola_rtwo" path="vendor/motorola/rtwo" remote="github" revision="cnb"/>
+  <!-- kernel -->
+  <project name="kernel_motorola_sm8550" path="kernel/motorola/sm8550" remote="motorola"/>
+  <project name="kernel_motorola_sm8550-devicetrees" path="kernel/motorola/sm8550-devicetrees" remote="motorola"/>
+  <project name="kernel_motorola_sm8550-modules" path="kernel/motorola/sm8550-modules" remote="motorola"/>
 
-    <!-- Hardware -->
-    <project name="LineageOS/android_hardware_motorola" path="hardware/motorola" remote="github" revision="lineage-24.0"/>
+  <!-- vendor -->
+  <project name="vendor_motorola_sm8550-common" path="vendor/motorola/sm8550-common" remote="motorola"/>
+  <project name="vendor_motorola_rtwo" path="vendor/motorola/rtwo" remote="motorola"/>
+
+  <project name="hardware_motorola" path="hardware/motorola" remote="evo"/>
 </manifest>
